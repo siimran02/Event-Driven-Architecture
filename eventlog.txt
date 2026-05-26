@@ -1,0 +1,5 @@
+2026-05-26T06:46:01.724Z - Application started 
+2026-05-26T06:46:01.757Z - Application  
+2026-05-26T06:46:04.726Z - Currrent memory usage:42.06 
+2026-05-26T06:46:07.732Z - Currrent memory usage:42.04 
+2026-05-26T06:46:10.741Z - Currrent memory usage:42.03 
